@@ -26,8 +26,8 @@ window.THIEP_VIEW = (function freeze(value) {
   "weddingDate": "2026-12-27",
   "couple": {
     "groom": {
-      "displayName": "Đặng Hiếu",
-      "fullName": "NGUYỄN MINH TUẤN",
+      "displayName": "Đăng Hiếu",
+      "fullName": "",
       "parents": {
         "fatherName": "Tạ Đăng Tư",
         "motherName": "Nguyễn Thị Nhuận"
@@ -36,7 +36,7 @@ window.THIEP_VIEW = (function freeze(value) {
     },
     "bride": {
       "displayName": "Đỗ Huyên",
-      "fullName": "TRẦN KHÁNH LINH",
+      "fullName": "",
       "parents": {
         "fatherName": "Đỗ Văn Cường",
         "motherName": "Nguyễn Thị Hằng"
@@ -81,7 +81,7 @@ window.THIEP_VIEW = (function freeze(value) {
         "venue": {
           "name": "Tại Tư Gia Nhà Trai",
           "address": "Thôn Đắc Sở 2, Xã Dương Hòa, Hà Nội",
-          "mapUrl": "https://maps.google.com/?q=21.0000,105.8000"
+          "mapUrl": "https://maps.app.goo.gl/smB8hAWTC9YpQf1A9"
         }
       }
     },
@@ -239,7 +239,7 @@ window.THIEP_VIEW = (function freeze(value) {
   "music": {
     "track": {
       "id": "background-song",
-      "url": "./assets/giai-cuu-the-gioi.mp3",
+      "url": "./musci.m4a",
       "title": "Giải cứu thế giới"
     },
     "volume": 0.35,

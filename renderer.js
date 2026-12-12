@@ -176,7 +176,7 @@ trong ngày trọng đại này.`)
             var l = r[u] || {},
                 c = l.parents || {},
                 h = [];
-            if (a(c.fatherName) && h.push("Ông " + a(c.fatherName)), a(c.motherName) && h.push("Bà " + a(c.motherName)), !(!h.length && !a(l.hometown))) {
+            if (a(c.fatherName) && h.push("Bố " + a(c.fatherName)), a(c.motherName) && h.push("Mẹ " + a(c.motherName)), !(!h.length && !a(l.hometown))) {
                 var f = n[s++];
                 f && (f.hidden = !1, f.setAttribute("data-side", u), g("h3", I(e, u), f), L(i(".parents", f), h.join(`
 `)), g(".hometown", a(l.hometown), f))
