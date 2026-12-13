@@ -2519,7 +2519,8 @@ body:has(.gift-dialog[open]) {
 }
 
 .welcome-copy .names-second {
-    margin-left: 0
+    margin-left: 0;
+    margin-top: 20px;
 }
 
 .welcome-copy .invite-label {
@@ -2641,7 +2642,7 @@ body:has(.gift-dialog[open]) {
     top: 14%;
     color: #653a42;
     font-size: min(10.7cqw, 5.3dvh);
-    line-height: 1.34
+    line-height: 1.75
 }
 
 .hero-card figure {
@@ -5744,7 +5745,8 @@ body:has(.gift-dialog[open]) {
 }
 
 .welcome-copy .names-second {
-    margin-left: 0
+    margin-left: 0;
+    margin-top: 20px;
 }
 
 .welcome-copy .invite-label {
@@ -5866,7 +5868,7 @@ body:has(.gift-dialog[open]) {
     top: 14%;
     color: #653a42;
     font-size: min(10.7cqw, 5.3dvh);
-    line-height: 1.34
+    line-height: 1.75
 }
 
 .hero-card figure {

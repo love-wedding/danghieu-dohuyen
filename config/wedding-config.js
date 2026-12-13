@@ -277,7 +277,7 @@ window.THIEP_VIEW = (function freeze(value) {
     "message": "Cảm ơn bạn đã dành thời gian\nvà tình cảm cho chúng mình.\nHẹn gặp bạn trong ngày vui!"
   },
   "seo": {
-    "title": "Thiệp Sen 3 — Minh Tuấn \u0026 Khánh Linh",
+    "title": "Đăng Hiếu \u0026 Đỗ Huyên",
     "description": "Trân trọng kính mời bạn đến chung vui cùng gia đình chúng mình."
   },
   "extra": {
